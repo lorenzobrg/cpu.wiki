@@ -14,7 +14,7 @@
       <tr>
         <td>add Rs, Rt, Rd</td>
         <td>R[d] ← R[s] + R[t]</td>
-        <td>0009</td>
+        <td>0000</td>
         <td>s</td>
         <td>t</td>
         <td>d</td>
